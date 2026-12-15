@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>水墨血条与怒气条规范</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;700;900&display=swap">
+<style>
+body{margin:0}
+a{color:#B8382A}a:hover{color:#8E2A1F}
+.cd{background:#F6F1E5;border:2px solid #1E1A16;box-shadow:inset 0 0 0 4px #F6F1E5,inset 0 0 0 5px rgba(30,26,22,.3);border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;box-sizing:border-box}
+.h2{margin:0;font-family:'Ma Shan Zheng';font-weight:400;font-size:30px;line-height:34px;color:#1E1A16}
+.bar{position:relative;border-radius:2px;background:#2B2824;box-shadow:0 0 0 1.5px #F2ECDE,0 0 0 3px #1E1A16;overflow:hidden}
+.bar>div{position:absolute;left:0;top:0;bottom:0}
+.hp{background:linear-gradient(180deg,#7FB69A,#3F7A5C);box-shadow:inset 0 2px 0 rgba(255,255,255,.28)}
+.rg{background:linear-gradient(90deg,#B5832E,#F0D58C)}
+.sh{background:repeating-linear-gradient(135deg,#C9D8E4 0 6px,#7F9FB8 6px 10px)}
+.tk{position:absolute;top:0;bottom:0;width:2px;background:#1E1A16}
+.mk{position:absolute;display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#B8382A;color:#F2ECDE;font-size:12px;font-weight:900}
+.lg{display:flex;gap:8px;font-size:13px;line-height:19px;color:#4E4A44}
+.lg b{color:#1E1A16}
+.st{display:flex;flex-direction:column;gap:8px}
+.cap{font-size:12px;line-height:18px;color:#5E5A53}
+.sw{display:flex;gap:8px;align-items:center}
+.sw>span:first-child{width:32px;height:32px;border-radius:4px;flex:none;box-shadow:0 0 0 1.5px #1E1A16}
+@keyframes glow{0%,100%{filter:brightness(1.2)}50%{filter:brightness(.9)}}
+@keyframes low{0%,100%{box-shadow:0 0 0 1.5px #F2ECDE,0 0 0 3px #1E1A16}50%{box-shadow:0 0 0 1.5px #F2ECDE,0 0 0 3px #1E1A16,0 0 0 6px rgba(184,56,42,.7)}}
+</style>
+</helmet>
+<div style="width: 1334px; height: 1000px; box-sizing: border-box; padding: 44px 48px; background: #E9E0CC; color: #1E1A16; font-family: 'Noto Serif SC', serif; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end">
+<div>
+<h1 style="margin: 0; font-family: 'Ma Shan Zheng'; font-weight: 400; font-size: 52px; line-height: 58px">血条与怒气条 · 水墨组件规范</h1>
+<p style="margin: 4px 0 0; font-size: 14px; color: #4E4A44">卷轴式底槽：内描宣纸色、外描浓墨；等级用朱砂印章；尺寸按 750×1334 竖屏设计稿标注</p>
+</div>
+<span style="display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 4px; background: #B8382A; color: #F2ECDE; font-family: 'Ma Shan Zheng'; font-size: 30px; transform: rotate(-5deg)">墨</span>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+<div class="cd">
+<h2 class="h2">单位血条结构</h2>
+<div style="display: flex; gap: 28px; align-items: center">
+<div style="position: relative; display: flex; align-items: center; gap: 14px; padding: 18px 12px 18px 0; flex: none">
+<div style="display: flex; align-items: center; justify-content: center; width: 54px; height: 54px; border-radius: 4px; background: #2F5A7A; font-family: 'Ma Shan Zheng'; font-size: 30px; color: #F2ECDE; box-shadow: 0 0 0 2.5px #F2ECDE, 0 0 0 5px rgba(30,26,22,.6); transform: rotate(-4deg)">62</div>
+<div style="width: 230px">
+<div style="font-size: 18px; font-weight: 900; margin-bottom: 8px">雷音</div>
+<div class="bar" style="height: 22px"><div style="width: 78%; background: #F2ECDE"></div><div class="hp" style="width: 58%"></div><div class="sh" style="left: 58%; width: 16%"></div></div>
+<div class="bar" style="height: 11px; margin-top: 8px; box-shadow: 0 0 0 2px #1E1A16"><div class="rg" style="width: 75%"></div><div class="tk" style="left: 25%"></div><div class="tk" style="left: 50%"></div><div class="tk" style="left: 75%"></div></div>
+</div>
+<span class="mk" style="left: -6px; top: 2px">1</span>
+<span class="mk" style="left: 130px; top: 16px">2</span>
+<span class="mk" style="left: 238px; top: 16px">3</span>
+<span class="mk" style="left: 206px; top: 16px">4</span>
+<span class="mk" style="left: 270px; top: 90px">5</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 7px">
+<div class="lg"><b>1</b><span><b>印章等级</b> 我方靛青 · 敌方朱砂 · 首领深朱</span></div>
+<div class="lg"><b>2</b><span><b>生命层</b> 石绿竖向渐变，顶部 2px 高光</span></div>
+<div class="lg"><b>3</b><span><b>掉血残影</b> 宣纸色，延迟后回落</span></div>
+<div class="lg"><b>4</b><span><b>护盾层</b> 接在生命右侧，靛青斜纹</span></div>
+<div class="lg"><b>5</b><span><b>怒气条</b> 藤黄到金，4 段刻度</span></div>
+</div>
+</div>
+</div>
+
+<div class="cd">
+<h2 class="h2">首领多层血条</h2>
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px"><span style="display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 900"><span style="font-family: 'Ma Shan Zheng'; font-weight: 400; font-size: 18px; padding: 1px 6px; border-radius: 3px; background: #B8382A; color: #F2ECDE">首领</span>石像魔</span><span style="font-family: 'Ma Shan Zheng'; font-size: 30px; line-height: 30px">×3</span></div>
+<div style="position: relative; padding: 0 9px">
+<div class="bar" style="height: 22px; background: #B5832E"><div style="width: 54%; background: #F2ECDE"></div><div style="width: 36%; background: linear-gradient(180deg, #9C7AAE, #6A4C7A); box-shadow: inset 0 2px 0 rgba(255,255,255,.28)"></div></div>
+<span style="position: absolute; left: 0; top: 50%; width: 8px; height: 32px; margin-top: -16px; border-radius: 2px; background: #5A3E2A; box-shadow: 0 0 0 1.5px #1E1A16"></span><span style="position: absolute; right: 0; top: 50%; width: 8px; height: 32px; margin-top: -16px; border-radius: 2px; background: #5A3E2A; box-shadow: 0 0 0 1.5px #1E1A16"></span>
+</div>
+</div>
+<div style="display: flex; gap: 10px; align-items: center; font-size: 13px; color: #4E4A44">
+<span style="width: 40px; height: 12px; border-radius: 2px; background: #6A4C7A"></span><span>第 3 层 黛紫</span>
+<span style="width: 40px; height: 12px; border-radius: 2px; background: #B5832E; margin-left: 8px"></span><span>第 2 层 赭黄</span>
+<span style="width: 40px; height: 12px; border-radius: 2px; background: #A8321F; margin-left: 8px"></span><span>第 1 层 朱砂</span>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #4E4A44">两端加木色卷轴头，像展开的画轴。当前层在上，下一层颜色做底；每破一层，×N 以毛笔字放大跳动 0.2 秒，并溅出一圈墨点。</p>
+</div>
+</div>
+
+<div class="cd">
+<h2 class="h2">状态一览</h2>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 40px">
+<div class="st"><b style="font-size: 14px">满血</b><div class="bar" style="height: 18px"><div class="hp" style="width: 100%"></div></div><div class="bar" style="height: 9px; box-shadow: 0 0 0 2px #1E1A16"><div class="rg" style="width: 25%"></div><div class="tk" style="left: 25%"></div><div class="tk" style="left: 50%"></div><div class="tk" style="left: 75%"></div></div><span class="cap">生命 &gt; 50%：石绿</span></div>
+<div class="st"><b style="font-size: 14px">受击残影</b><div class="bar" style="height: 18px"><div style="width: 80%; background: #F2ECDE"></div><div style="width: 46%; background: linear-gradient(180deg, #E0B25A, #B5832E); box-shadow: inset 0 2px 0 rgba(255,255,255,.28)"></div></div><div class="bar" style="height: 9px; box-shadow: 0 0 0 2px #1E1A16"><div class="rg" style="width: 50%"></div><div class="tk" style="left: 25%"></div><div class="tk" style="left: 50%"></div><div class="tk" style="left: 75%"></div></div><span class="cap">25–50%：藤黄；宣纸色残影 0.35 秒后回落</span></div>
+<div class="st"><b style="font-size: 14px">低血量</b><div class="bar" style="height: 18px; animation: low 1s ease-in-out infinite"><div style="width: 18%; background: linear-gradient(180deg, #D9705C, #A8321F); box-shadow: inset 0 2px 0 rgba(255,255,255,.28)"></div></div><div class="bar" style="height: 9px; box-shadow: 0 0 0 2px #1E1A16"><div class="rg" style="width: 75%"></div><div class="tk" style="left: 25%"></div><div class="tk" style="left: 50%"></div><div class="tk" style="left: 75%"></div></div><span class="cap">&lt; 25%：朱砂，外圈朱砂光闪烁</span></div>
+<div class="st"><b style="font-size: 14px">护盾</b><div class="bar" style="height: 18px"><div class="hp" style="width: 64%"></div><div class="sh" style="left: 64%; width: 24%"></div></div><div class="bar" style="height: 9px; box-shadow: 0 0 0 2px #1E1A16"><div class="rg" style="width: 50%"></div><div class="tk" style="left: 25%"></div><div class="tk" style="left: 50%"></div><div class="tk" style="left: 75%"></div></div><span class="cap">护盾先扣，靛青斜纹接在生命右侧</span></div>
+<div class="st"><b style="font-size: 14px; color: #B8382A">怒气满</b><div class="bar" style="height: 18px"><div class="hp" style="width: 72%"></div></div><div class="bar" style="height: 9px; box-shadow: 0 0 0 2px #1E1A16, 0 0 10px rgba(240,213,140,.9)"><div class="rg" style="width: 100%; animation: glow .9s ease-in-out infinite"></div><div class="tk" style="left: 25%"></div><div class="tk" style="left: 50%"></div><div class="tk" style="left: 75%"></div></div><span class="cap">金色呼吸 0.9 秒，头像卡换朱砂边</span></div>
+<div class="st" style="opacity: .5"><b style="font-size: 14px">阵亡</b><div class="bar" style="height: 18px"></div><div class="bar" style="height: 9px; box-shadow: 0 0 0 2px #1E1A16"><div class="tk" style="left: 25%"></div><div class="tk" style="left: 50%"></div><div class="tk" style="left: 75%"></div></div><span class="cap" style="color: #1E1A16">整体半透明，立绘褪成淡墨</span></div>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 24px">
+<div class="cd">
+<h2 class="h2">色彩</h2>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 16px; font-size: 12px; line-height: 17px; color: #4E4A44">
+<div class="sw"><span style="background: #3F7A5C"></span><span><b style="color: #1E1A16">石绿 · 生命高</b><br>#3F7A5C</span></div>
+<div class="sw"><span style="background: #B5832E"></span><span><b style="color: #1E1A16">藤黄 · 生命中</b><br>#B5832E</span></div>
+<div class="sw"><span style="background: #A8321F"></span><span><b style="color: #1E1A16">朱砂 · 低血/敌方</b><br>#A8321F</span></div>
+<div class="sw"><span style="background: #F2ECDE"></span><span><b style="color: #1E1A16">宣纸 · 残影</b><br>#F2ECDE</span></div>
+<div class="sw"><span style="background: #7F9FB8"></span><span><b style="color: #1E1A16">靛青 · 护盾</b><br>#7F9FB8</span></div>
+<div class="sw"><span style="background: linear-gradient(90deg, #B5832E, #F0D58C)"></span><span><b style="color: #1E1A16">金 · 怒气</b><br>#B5832E→#F0D58C</span></div>
+<div class="sw"><span style="background: #6A4C7A"></span><span><b style="color: #1E1A16">黛紫 · 首领 3 层</b><br>#6A4C7A</span></div>
+<div class="sw"><span style="background: #1E1A16"></span><span><b style="color: #1E1A16">浓墨 · 描边</b><br>#1E1A16</span></div>
+</div>
+</div>
+<div class="cd">
+<h2 class="h2">尺寸与动效</h2>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; line-height: 19px; color: #4E4A44">
+<span><b style="color: #1E1A16">单位血条</b> 82×10 · 怒气 82×6（5v5 九宫格）</span>
+<span><b style="color: #1E1A16">头像卡</b> 126×200 宣纸卡 · 血条 106×12</span>
+<span><b style="color: #1E1A16">首领血条</b> 660×22 + 两端卷轴头 8×32</span>
+<span><b style="color: #1E1A16">扣血</b> 填充 0.18 秒 → 残影延迟 0.35 秒，再 0.55 秒回落</span>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1334,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

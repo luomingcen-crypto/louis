@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>竖屏水墨战斗界面演示</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;700;900&display=swap">
+<style>
+body{margin:0}
+a{color:#B8382A}a:hover{color:#8E2A1F}
+.ub,.pc,.hb{all:unset;box-sizing:border-box;cursor:pointer}
+.ub{position:absolute;width:116px;display:flex;flex-direction:column;align-items:center;transition:opacity .4s}
+.ub:focus-visible,.pc:focus-visible,.hb:focus-visible{outline:3px solid #B8382A;outline-offset:4px;border-radius:8px}
+.ub:hover svg{filter:drop-shadow(0 0 10px rgba(184,56,42,.7))}
+.hpb{display:block;position:relative;height:10px;border-radius:2px;background:#2B2824;box-shadow:0 0 0 1.5px #F2ECDE,0 0 0 3px #1E1A16;overflow:hidden}
+.hpb span{display:block;position:absolute;left:0;top:0;bottom:0}
+.tr{background:#F2ECDE;transition:width .55s ease .35s}
+.fl{transition:width .18s ease-out;box-shadow:inset 0 2px 0 rgba(255,255,255,.28)}
+.rgb{display:block;position:relative;height:6px;margin-top:5px;border-radius:1px;background:#2B2824;box-shadow:0 0 0 1.5px #1E1A16;overflow:hidden}
+.rgb span{display:block;position:absolute;top:0;bottom:0}
+.rf{left:0;transition:width .3s;background:linear-gradient(90deg,#B5832E,#F0D58C)}
+.tk{width:2px;background:#1E1A16}
+.lv{display:flex;align-items:center;justify-content:center;flex:none;width:26px;height:26px;border-radius:3px;font:16px 'Ma Shan Zheng';color:#F2ECDE;box-shadow:0 0 0 1.5px #F2ECDE,0 0 0 3px rgba(30,26,22,.6);transform:rotate(-4deg)}
+@keyframes glow{0%,100%{opacity:1;filter:brightness(1.2)}50%{opacity:.75;filter:brightness(.95)}}
+.full{animation:glow .9s ease-in-out infinite}
+.pc{display:flex;flex-direction:column;align-items:center;gap:6px;width:126px;height:200px;padding:12px 10px;border-radius:6px;background:#EFE7D6;border:2px solid #1E1A16;box-shadow:inset 0 0 0 4px #EFE7D6,inset 0 0 0 5px rgba(30,26,22,.35);color:#1E1A16;transition:transform .15s,box-shadow .3s}
+.pc:hover{transform:translateY(-4px)}
+.cap{position:absolute;top:50%;width:6px;height:18px;margin-top:-9px;border-radius:2px;background:#5A3E2A;box-shadow:0 0 0 1.5px #1E1A16}
+.hb{display:flex;align-items:center;justify-content:center;gap:8px;min-width:88px;height:72px;padding:0 22px;border-radius:36px;background:rgba(30,26,22,.82);border:2px solid rgba(242,236,222,.55);color:#F2ECDE;font:30px 'Ma Shan Zheng'}
+.pop{position:absolute;left:50%;top:64px;white-space:nowrap;pointer-events:none;opacity:0;font-family:'Ma Shan Zheng';line-height:1;-webkit-text-stroke:1.5px #F2ECDE;paint-order:stroke fill;text-shadow:0 0 8px #F2ECDE}
+.pa{animation:popA 1.1s ease-out forwards}.pb{animation:popB 1.1s ease-out forwards}
+@keyframes popA{0%{opacity:0;transform:translate(-50%,0) scale(1.8)}15%{opacity:1;transform:translate(-50%,0) scale(1)}70%{opacity:1;transform:translate(-50%,-34px)}100%{opacity:0;transform:translate(-50%,-50px)}}
+@keyframes popB{0%{opacity:0;transform:translate(-50%,0) scale(1.8)}15%{opacity:1;transform:translate(-50%,0) scale(1)}70%{opacity:1;transform:translate(-50%,-34px)}100%{opacity:0;transform:translate(-50%,-50px)}}
+</style>
+</helmet>
+<div style="position: relative; width: 750px; height: 1334px; overflow: hidden; font-family: 'Noto Serif SC', serif; color: #F2ECDE; background: #E7DECB">
+<svg width="750" height="1334" viewBox="0 0 750 1334" aria-hidden="true" style="position: absolute; inset: 0; display: block">
+<defs>
+<linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2ECDE"></stop><stop offset=".55" stop-color="#E7DECB"></stop><stop offset="1" stop-color="#D2C6AE"></stop></linearGradient>
+<linearGradient id="mFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8F8A80" stop-opacity=".7"></stop><stop offset="1" stop-color="#8F8A80" stop-opacity="0"></stop></linearGradient>
+<linearGradient id="mMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E4A44" stop-opacity=".92"></stop><stop offset="1" stop-color="#4E4A44" stop-opacity="0"></stop></linearGradient>
+<linearGradient id="mNear" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1F1C19" stop-opacity=".95"></stop><stop offset="1" stop-color="#1F1C19" stop-opacity=".1"></stop></linearGradient>
+<radialGradient id="wash" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6E6A62" stop-opacity=".2"></stop><stop offset="1" stop-color="#6E6A62" stop-opacity="0"></stop></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".48" r=".8"><stop offset=".6" stop-color="#3A2E22" stop-opacity="0"></stop><stop offset="1" stop-color="#3A2E22" stop-opacity=".4"></stop></radialGradient>
+<linearGradient id="hudT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14110E" stop-opacity=".78"></stop><stop offset="1" stop-color="#14110E" stop-opacity="0"></stop></linearGradient>
+<linearGradient id="hudB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#14110E" stop-opacity=".92"></stop><stop offset=".6" stop-color="#14110E" stop-opacity=".6"></stop><stop offset="1" stop-color="#14110E" stop-opacity="0"></stop></linearGradient>
+<filter id="brush" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="3"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="14"></feDisplacementMap></filter>
+<filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"></feGaussianBlur></filter>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7"></feTurbulence><feColorMatrix values="0 0 0 0 0.3  0 0 0 0 0.26  0 0 0 0 0.2  0 0 0 0.12 0"></feColorMatrix></filter>
+</defs>
+<rect width="750" height="1334" fill="url(#paper)"></rect>
+<rect width="750" height="1334" filter="url(#grain)"></rect>
+<circle cx="560" cy="176" r="42" fill="#C0402C" opacity=".82"></circle>
+<path d="M0 330 C60 250 90 200 140 192 C180 230 200 262 240 252 C290 170 330 118 380 128 C420 180 450 232 500 222 C540 160 600 142 650 172 C690 200 720 232 750 222 L750 400 L0 400 Z" fill="url(#mFar)" filter="url(#brush)"></path>
+<g fill="#F2ECDE" filter="url(#soft)" opacity=".9"><ellipse cx="200" cy="330" rx="240" ry="34"></ellipse><ellipse cx="560" cy="318" rx="260" ry="30"></ellipse></g>
+<path d="M0 170 C30 160 60 140 84 160 C104 220 130 290 170 330 C200 370 214 414 200 450 L0 450 Z" fill="url(#mMid)" filter="url(#brush)"></path>
+<path d="M750 230 C720 224 694 256 668 296 C640 336 612 360 600 404 L750 424 Z" fill="url(#mMid)" filter="url(#brush)"></path>
+<path d="M56 186 C80 150 110 132 150 120" stroke="#2B2824" stroke-width="8" fill="none" stroke-linecap="round" filter="url(#brush)"></path>
+<g fill="#2B2824" opacity=".85" filter="url(#brush)"><ellipse cx="150" cy="114" rx="46" ry="12"></ellipse><ellipse cx="108" cy="134" rx="36" ry="10"></ellipse><ellipse cx="176" cy="132" rx="30" ry="8"></ellipse><ellipse cx="128" cy="98" rx="26" ry="8"></ellipse></g>
+<g stroke="#2B2824" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M450 104 q8 -8 16 0 q8 -8 16 0"></path><path d="M492 128 q6 -6 12 0 q6 -6 12 0"></path><path d="M420 140 q5 -5 10 0 q5 -5 10 0"></path></g>
+<g transform="translate(684 252)"><rect width="40" height="40" rx="4" fill="#B8382A" opacity=".9"></rect><text x="20" y="28" text-anchor="middle" font-size="22" fill="#F2ECDE" font-family="Noto Sans SC" font-weight="900">墨</text></g>
+<ellipse cx="375" cy="662" rx="420" ry="360" fill="url(#wash)"></ellipse>
+<g stroke="#5E5A53" stroke-linecap="round" fill="none" opacity=".28" filter="url(#brush)"><path d="M40 420 C180 410 300 424 420 414" stroke-width="5"></path><path d="M330 912 C450 902 560 916 710 906" stroke-width="6"></path><path d="M60 940 C160 934 230 944 300 938" stroke-width="4"></path></g>
+<ellipse cx="375" cy="662" rx="352" ry="252" fill="none" stroke="#2B2824" stroke-width="4" opacity=".22" filter="url(#brush)"></ellipse>
+<path d="M375 430 L375 900" stroke="#2B2824" stroke-width="2" stroke-dasharray="4 12" opacity=".3"></path>
+<g fill="#2F5A7A" fill-opacity=".06" stroke="#2F5A7A" stroke-opacity=".45" stroke-width="2.5">
+<ellipse cx="72" cy="482" rx="50" ry="17"></ellipse><ellipse cx="186" cy="482" rx="50" ry="17"></ellipse><ellipse cx="300" cy="482" rx="50" ry="17"></ellipse>
+<ellipse cx="72" cy="662" rx="50" ry="17"></ellipse><ellipse cx="186" cy="662" rx="50" ry="17"></ellipse><ellipse cx="300" cy="662" rx="50" ry="17"></ellipse>
+<ellipse cx="72" cy="842" rx="50" ry="17"></ellipse><ellipse cx="186" cy="842" rx="50" ry="17"></ellipse><ellipse cx="300" cy="842" rx="50" ry="17"></ellipse>
+</g>
+<g fill="#A8321F" fill-opacity=".06" stroke="#A8321F" stroke-opacity=".45" stroke-width="2.5">
+<ellipse cx="450" cy="482" rx="50" ry="17"></ellipse><ellipse cx="564" cy="482" rx="50" ry="17"></ellipse><ellipse cx="678" cy="482" rx="50" ry="17"></ellipse>
+<ellipse cx="450" cy="662" rx="50" ry="17"></ellipse><ellipse cx="564" cy="662" rx="50" ry="17"></ellipse><ellipse cx="678" cy="662" rx="50" ry="17"></ellipse>
+<ellipse cx="450" cy="842" rx="50" ry="17"></ellipse><ellipse cx="564" cy="842" rx="50" ry="17"></ellipse><ellipse cx="678" cy="842" rx="50" ry="17"></ellipse>
+</g>
+<g fill="#2B2824" opacity=".5"><circle cx="232" cy="384" r="3"></circle><circle cx="242" cy="392" r="1.6"></circle><circle cx="520" cy="936" r="3.4"></circle><circle cx="532" cy="928" r="1.8"></circle></g>
+<path d="M0 1334 L0 1010 C50 980 110 990 160 1030 C200 1060 240 1120 260 1334 Z" fill="url(#mNear)" filter="url(#brush)"></path>
+<path d="M750 1334 L750 990 C700 970 640 990 590 1040 C560 1080 520 1160 500 1334 Z" fill="url(#mNear)" filter="url(#brush)"></path>
+<g stroke="#1F1C19" stroke-linecap="round" fill="none"><path d="M40 1090 L52 940" stroke-width="7"></path><path d="M78 1100 L84 970" stroke-width="5"></path><path d="M700 1080 L688 930" stroke-width="7"></path></g>
+<g fill="#1F1C19" filter="url(#brush)"><path d="M52 950 q30 -16 60 -6 q-30 10 -60 6 z"></path><path d="M50 990 q-30 -14 -56 -2 q28 8 56 2 z"></path><path d="M688 944 q-30 -16 -60 -6 q30 10 60 6 z"></path><path d="M690 990 q30 -12 56 0 q-28 8 -56 0 z"></path></g>
+<rect width="750" height="1334" fill="url(#vig)"></rect>
+<rect width="750" height="240" fill="url(#hudT)"></rect>
+<rect y="940" width="750" height="394" fill="url(#hudB)"></rect>
+</svg>
+
+<sc-for list="{{allies}}" as="u" hint-placeholder-count="5">
+<div class="ub" style="left: {{u.left}}px; top: {{u.top}}px; opacity: {{u.op}}; cursor: default">
+<span style="display: flex; align-items: center; gap: 7px; width: 114px">
+<span class="lv" style="background: #2F5A7A">{{u.lv}}</span>
+<span style="display: block; flex: 1; min-width: 0">
+<span style="display: block; font-size: 15px; font-weight: 900; line-height: 18px; margin-bottom: 4px; color: #1E1A16; text-shadow: 0 0 3px #F4EFE4, 0 0 6px #F4EFE4">{{u.name}}</span>
+<span class="hpb"><span class="tr" style="width: {{u.hpw}}"></span><span class="fl" style="width: {{u.hpw}}; background: {{u.hpBg}}"></span></span>
+<span class="rgb"><span class="{{u.rageCls}}" style="width: {{u.ragew}}"></span><span class="tk" style="left: 25%"></span><span class="tk" style="left: 50%"></span><span class="tk" style="left: 75%"></span></span>
+</span>
+</span>
+<svg width="96" height="124" viewBox="0 0 100 130" aria-hidden="true" style="display: block; margin-top: 4px">
+<ellipse cx="50" cy="122" rx="38" ry="8" fill="#1E1A16" opacity=".3"></ellipse>
+<path d="M22 118 Q26 66 50 50 Q74 66 78 118 Z" fill="#3A4A5C" stroke="#1E1A16" stroke-width="2"></path>
+<circle cx="50" cy="34" r="15" fill="#3A4A5C" stroke="#1E1A16" stroke-width="2"></circle>
+<path d="M78 64 L94 24" stroke="#1E1A16" stroke-width="3" stroke-linecap="round"></path>
+<text x="50" y="98" text-anchor="middle" font-size="11" fill="#DCE6EE" font-family="Noto Serif SC">立绘位</text>
+</svg>
+<span class="{{u.popCls}}" aria-hidden="true" style="color: {{u.popColor}}; font-size: {{u.popSize}}px">{{u.pop}}</span>
+</div>
+</sc-for>
+
+<sc-for list="{{foes}}" as="u" hint-placeholder-count="5">
+<button class="ub" onClick="{{u.hit}}" aria-label="{{u.aria}}" style="left: {{u.left}}px; top: {{u.top}}px; opacity: {{u.op}}">
+<span style="display: flex; align-items: center; gap: 7px; width: 114px">
+<span class="lv" style="background: {{u.lvBg}}">{{u.lv}}</span>
+<span style="display: block; flex: 1; min-width: 0">
+<span style="display: block; font-size: 15px; font-weight: 900; line-height: 18px; margin-bottom: 4px; text-shadow: 0 0 3px #F4EFE4, 0 0 6px #F4EFE4; color: {{u.nameColor}}">{{u.name}}</span>
+<span class="hpb" style="background: {{u.hpBack}}"><span class="tr" style="width: {{u.hpw}}"></span><span class="fl" style="width: {{u.hpw}}; background: {{u.hpBg}}"></span></span>
+<span class="rgb"><span class="{{u.rageCls}}" style="width: {{u.ragew}}"></span><span class="tk" style="left: 25%"></span><span class="tk" style="left: 50%"></span><span class="tk" style="left: 75%"></span></span>
+</span>
+</span>
+<svg width="96" height="124" viewBox="0 0 100 130" aria-hidden="true" style="display: block; margin-top: 4px; transform: {{u.tf}}; transform-origin: 50% 0">
+<ellipse cx="50" cy="122" rx="38" ry="8" fill="#1E1A16" opacity=".3"></ellipse>
+<path d="M22 118 Q26 66 50 50 Q74 66 78 118 Z" fill="#5C3A34" stroke="#1E1A16" stroke-width="2"></path>
+<circle cx="50" cy="34" r="15" fill="#5C3A34" stroke="#1E1A16" stroke-width="2"></circle>
+<path d="M78 64 L94 24" stroke="#1E1A16" stroke-width="3" stroke-linecap="round"></path>
+</svg>
+<span class="{{u.popCls}}" aria-hidden="true" style="color: {{u.popColor}}; font-size: {{u.popSize}}px">{{u.pop}}</span>
+</button>
+</sc-for>
+
+
+<div style="position: absolute; left: 36px; right: 36px; top: 36px; display: flex; justify-content: space-between; align-items: center">
+<div style="display: flex; align-items: baseline; gap: 10px">
+<span style="font-family: 'Ma Shan Zheng'; font-size: 48px; line-height: 56px; color: #F2ECDE; text-shadow: 0 2px 0 #1E1A16">第 {{round}} 回合</span>
+<span style="font-size: 20px; color: #CFC6B6">/ 二十</span>
+</div>
+<div style="display: flex; gap: 14px">
+<button class="hb" onClick="{{toggleAuto}}" aria-pressed="{{auto}}" style="border-color: {{autoBorder}}; color: {{autoColor}}">自动</button>
+<button class="hb" onClick="{{toggleFast}}" aria-label="切换战斗速度" style="padding: 0 18px">{{speed}}</button>
+<button class="hb" aria-label="暂停" style="padding: 0; width: 72px; min-width: 72px"><svg width="26" height="26" viewBox="0 0 18 18" aria-hidden="true"><path d="M6 3v12M12 3v12" stroke="#F2ECDE" stroke-width="3" stroke-linecap="round"></path></svg></button>
+</div>
+</div>
+
+<div style="position: absolute; left: 36px; right: 36px; top: 124px">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px">
+<span style="display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 900; text-shadow: 0 1px 3px #000"><span style="font-family: 'Ma Shan Zheng'; font-weight: 400; font-size: 20px; padding: 2px 6px; border-radius: 3px; background: #B8382A; color: #F2ECDE; text-shadow: none">首领</span>石像魔 <span style="font-size: 18px; font-weight: 400; color: #CFC6B6">六十五级</span></span>
+<span style="font-family: 'Ma Shan Zheng'; font-size: 36px; line-height: 36px; color: #F2ECDE; text-shadow: 0 2px 0 #1E1A16">×{{bossLayers}}</span>
+</div>
+<div style="position: relative; padding: 0 9px">
+<div class="hpb" style="height: 22px; background: {{bossBack}}"><span class="tr" style="width: {{bossW}}"></span><span class="fl" style="width: {{bossW}}; background: {{bossFront}}"></span></div>
+<span class="cap" style="left: 0; height: 32px; margin-top: -16px; width: 8px"></span><span class="cap" style="right: 0; height: 32px; margin-top: -16px; width: 8px"></span>
+</div>
+<div style="display: flex; justify-content: space-between; margin-top: 8px; font-size: 18px; color: #CFC6B6"><span>{{bossHp}} / 300</span><span>每破一层 · 眩晕一回合</span></div>
+</div>
+
+<div style="position: absolute; left: 36px; right: 36px; top: 1002px; display: flex; justify-content: space-between; align-items: center; gap: 16px">
+<span style="flex: 1; min-width: 0; font-size: 20px; line-height: 28px; color: #F2ECDE; text-shadow: 0 1px 3px #000">{{log}}</span>
+<button class="hb" onClick="{{reset}}" style="height: 60px; min-width: 80px; border-radius: 6px; background: #B8382A; border-color: #F2ECDE; flex: none">重来</button>
+</div>
+
+<div style="position: absolute; left: 36px; bottom: 40px; display: flex; gap: 12px">
+<sc-for list="{{allies}}" as="u" hint-placeholder-count="5">
+<button class="pc" onClick="{{u.ult}}" aria-label="{{u.ultAria}}" style="border-color: {{u.cardBorder}}; box-shadow: {{u.cardGlow}}; opacity: {{u.op}}">
+<span style="display: flex; align-items: center; justify-content: center; flex: none; width: 68px; height: 68px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #6E6A62, #1E1A16 75%); box-shadow: 0 0 0 3px {{u.ring}}, 0 0 0 5px #1E1A16; font-family: 'Ma Shan Zheng'; font-size: 38px; color: #F2ECDE">{{u.init}}</span>
+<span style="display: flex; justify-content: space-between; align-items: baseline; width: 100%; margin-top: 4px"><span style="font-family: 'Ma Shan Zheng'; font-size: 26px; line-height: 30px">{{u.name}}</span><span style="font-size: 14px; color: #5E5A53">{{u.role}}</span></span>
+<span class="hpb" style="width: 100%; height: 12px"><span class="tr" style="width: {{u.hpw}}"></span><span class="fl" style="width: {{u.hpw}}; background: {{u.hpBg}}"></span></span>
+<span class="rgb" style="width: 100%; height: 9px; margin-top: 4px"><span class="{{u.rageCls}}" style="width: {{u.ragew}}"></span><span class="tk" style="left: 25%"></span><span class="tk" style="left: 50%"></span><span class="tk" style="left: 75%"></span></span>
+<span style="font-size: 15px; line-height: 20px; color: {{u.tagColor}}; font-weight: 700">{{u.tag}}</span>
+</button>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":750,"height":1334}}'>
+const COLX_A = [14, 128, 242];
+const COLX_E = [620, 506, 392];
+const ROWY = [320, 500, 680];
+const AL = [
+  { name: '铁壁', role: '坦克', lv: 61, init: '铁', ring: '#B08A4A', ult: '磐石震地', c: 2, r: 0 },
+  { name: '雷音', role: '输出', lv: 62, init: '雷', ring: '#2F5A7A', ult: '雷霆万钧', c: 2, r: 2 },
+  { name: '青岚', role: '辅助', lv: 60, init: '青', ring: '#3F7A5C', ult: '岚风裂空', c: 1, r: 1 },
+  { name: '赤焰', role: '法师', lv: 60, init: '赤', ring: '#B8382A', ult: '焚天烈焰', c: 0, r: 0 },
+  { name: '月影', role: '刺客', lv: 59, init: '月', ring: '#6A4C7A', ult: '残月无痕', c: 0, r: 2 }
+];
+const FO = [
+  { name: '石像魔', lv: 65, boss: true, c: 1, r: 1 },
+  { name: '遗迹傀儡', lv: 58, c: 2, r: 0 },
+  { name: '岩甲兵', lv: 58, c: 2, r: 2 },
+  { name: '暗影游魂', lv: 57, c: 0, r: 0 },
+  { name: '幽灯巫', lv: 57, c: 0, r: 2 }
+];
+const LAYER = ['#A8321F', '#B5832E', '#6A4C7A'];
+const LAYER_HI = ['#D9705C', '#E0B25A', '#9C7AAE'];
+const GRAD = (a, b) => 'linear-gradient(180deg,' + a + ',' + b + ')';
+const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const unit = (hp, rage) => ({ hp, rage, pop: '', pn: 0, crit: false });
+const popped = (x, text, crit) => ({ ...x, pop: text, pn: x.pn + 1, crit: !!crit });
+const fxCls = (base, n) => (n > 0 ? base + (n % 2 ? 'a' : 'b') : '');
+function fresh() {
+  return {
+    a: [unit(100, 50), unit(82, 100), unit(64, 25), unit(90, 75), unit(22, 0)],
+    e: [unit(236, 40), unit(100, 0), unit(80, 25), unit(60, 50), unit(45, 75)],
+    hits: 10, auto: false, fast: false,
+    log: '点击右侧敌人攻击；怒气满时点击下方头像放大招'
+  };
+}
+function bossParts(hp) {
+  const layers = hp > 0 ? Math.ceil(hp / 100) : 0;
+  const pct = hp > 0 ? hp - (layers - 1) * 100 : 0;
+  return {
+    layers, pct,
+    front: layers ? GRAD(LAYER_HI[layers - 1], LAYER[layers - 1]) : '#2B2824',
+    back: layers > 1 ? LAYER[layers - 2] : '#2B2824'
+  };
+}
+class Component extends DCLogic {
+  st() { return this.state && this.state.a && this.state.a[0] && 'pn' in this.state.a[0] ? this.state : fresh(); }
+  hit(i) {
+    const s = this.st();
+    if (s.e[i].hp <= 0) return;
+    const alive = [0, 1, 2, 3, 4].filter((k) => s.a[k].hp > 0);
+    if (!alive.length) return;
+    const who = alive[s.hits % alive.length];
+    const crit = Math.random() < 0.25;
+    const d = Math.round(rnd(14, 26) * (crit ? 1.5 : 1));
+    const e = s.e.map((x, k) => (k === i ? popped({ ...x, hp: Math.max(0, x.hp - d), rage: Math.min(100, x.rage + 15) }, (crit ? '暴击 ' : '') + '−' + d, crit) : x));
+    let a = s.a.map((x, k) => (k === who ? { ...x, rage: Math.min(100, x.rage + 34) } : x));
+    let log = AL[who].name + ' 攻击 ' + FO[i].name + '，' + (crit ? '暴击！' : '') + '造成 ' + d + ' 点伤害';
+    if (e.some((x) => x.hp > 0)) {
+      const t = alive[rnd(0, alive.length - 1)];
+      const cd = rnd(6, 14);
+      a = a.map((x, k) => (k === t ? popped({ ...x, hp: Math.max(0, x.hp - cd), rage: Math.min(100, x.rage + 10) }, '−' + cd) : x));
+      log += '；' + AL[t].name + ' 受到反击 ' + cd + ' 点';
+    } else {
+      log = '战斗胜利！点击「重来」再战一局';
+    }
+    this.setState({ ...s, a, e, hits: s.hits + 1, log });
+  }
+  ult(i) {
+    const s = this.st();
+    const x = s.a[i];
+    if (x.hp <= 0) return;
+    if (x.rage < 100) { this.setState({ ...s, log: AL[i].name + ' 怒气未满（' + x.rage + '%），无法释放大招' }); return; }
+    const e = s.e.map((f, k) => {
+      if (f.hp <= 0) return f;
+      const d = FO[k].boss ? 60 : 38;
+      return popped({ ...f, hp: Math.max(0, f.hp - d) }, '−' + d, true);
+    });
+    const a = s.a.map((y, k) => (k === i ? { ...y, rage: 0 } : y));
+    this.setState({
+      ...s, a, e, hits: s.hits + 1,
+      log: AL[i].name + ' 释放大招「' + AL[i].ult + '」，对全体敌人造成伤害'
+    });
+  }
+  renderVals() {
+    const s = this.st();
+    const allies = s.a.map((x, i) => {
+      const full = x.rage >= 100;
+      const hpBg = x.hp > 50 ? GRAD('#7FB69A', '#3F7A5C') : x.hp > 25 ? GRAD('#E0B25A', '#B5832E') : GRAD('#D9705C', '#A8321F');
+      return {
+        ...AL[i], left: COLX_A[AL[i].c], top: ROWY[AL[i].r], hp: x.hp,
+        hpw: x.hp + '%', hpBg, ragew: x.rage + '%',
+        rageCls: full ? 'rf full' : 'rf',
+        op: x.hp > 0 ? 1 : 0.4,
+        pop: x.pop, popCls: 'pop ' + fxCls('p', x.pn), popColor: '#A8321F', popSize: 34,
+        cardBorder: full ? '#B8382A' : '#1E1A16',
+        cardGlow: full ? 'inset 0 0 0 4px #EFE7D6, inset 0 0 0 5px #B8382A, 0 0 22px rgba(240,213,140,.6)' : 'inset 0 0 0 4px #EFE7D6, inset 0 0 0 5px rgba(30,26,22,.35)',
+        tag: x.hp <= 0 ? '已阵亡' : full ? '大招就绪' : '怒气 ' + x.rage + '%',
+        tagColor: full && x.hp > 0 ? '#B8382A' : '#5E5A53',
+        ultAria: AL[i].name + '，生命 ' + x.hp + '，怒气 ' + x.rage + '%，释放大招',
+        ult: () => this.ult(i)
+      };
+    });
+    const foes = s.e.map((x, i) => {
+      const f = FO[i];
+      let hpw = x.hp + '%', hpBg = GRAD('#D9705C', '#A8321F'), hpBack = '#2B2824';
+      if (f.boss) { const b = bossParts(x.hp); hpw = b.pct + '%'; hpBg = b.front; hpBack = b.back; }
+      return {
+        ...f, left: COLX_E[f.c], top: ROWY[f.r], hpw, hpBg, hpBack,
+        ragew: x.rage + '%', rageCls: x.rage >= 100 ? 'rf full' : 'rf',
+        lvBg: f.boss ? '#8E2A1F' : '#B8382A',
+        nameColor: f.boss ? '#A8321F' : '#1E1A16',
+        tf: f.boss ? 'scaleX(-1) scale(1.15)' : 'scaleX(-1)',
+        op: x.hp > 0 ? 1 : 0.3,
+        pop: x.pop, popCls: 'pop ' + fxCls('p', x.pn),
+        popColor: x.crit ? '#B8382A' : '#1E1A16', popSize: x.crit ? 44 : 34,
+        aria: '攻击 ' + f.name + '，剩余生命 ' + x.hp,
+        hit: () => this.hit(i)
+      };
+    });
+    const b = bossParts(s.e[0].hp);
+    return {
+      allies, foes, log: s.log, round: Math.floor(s.hits / 5) + 1,
+      bossLayers: b.layers, bossW: b.pct + '%', bossFront: b.front, bossBack: b.back, bossHp: s.e[0].hp,
+      auto: s.auto ? 'true' : 'false',
+      autoBorder: s.auto ? '#F0D58C' : 'rgba(242,236,222,.55)',
+      autoColor: s.auto ? '#F0D58C' : '#F2ECDE',
+      speed: s.fast ? '二倍' : '一倍',
+      toggleAuto: () => this.setState({ ...s, auto: !s.auto }),
+      toggleFast: () => this.setState({ ...s, fast: !s.fast }),
+      reset: () => this.setState(fresh())
+    };
+  }
+}
+</script>
+</body>
+</html>

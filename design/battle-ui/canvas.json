@@ -1,0 +1,53 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Backgrounds.dc.html": {
+      "h": 900,
+      "title": "竖屏战斗背景 · 场景系列",
+      "w": 1380,
+      "x": 830,
+      "y": 0
+    },
+    "Bars.dc.html": {
+      "h": 1000,
+      "title": "血条与怒气条 · 组件规范",
+      "w": 1334,
+      "x": 830,
+      "y": 1020
+    },
+    "Main.dc.html": {
+      "h": 4061,
+      "is_interactive": true,
+      "title": "竖屏战斗界面 · 可交互演示",
+      "w": 2061,
+      "x": 0,
+      "y": -2727
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-15T01:53:17Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {
+    "title": {
+      "kind": "title1",
+      "maxW": 2210,
+      "text": "原创竖屏卡牌 RPG · 战斗 UI 探索",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Backgrounds.dc.html",
+    "Bars.dc.html"
+  ],
+  "pages": [],
+  "title": "卡牌RPG战斗背景与血条怒气条设计"
+}
